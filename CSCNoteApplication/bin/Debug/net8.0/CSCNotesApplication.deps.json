@@ -1,0 +1,39 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "CSCNotesApplication/1.0.0": {
+        "dependencies": {
+          "CSCNoteAppDomain": "1.0.0"
+        },
+        "runtime": {
+          "CSCNotesApplication.dll": {}
+        }
+      },
+      "CSCNoteAppDomain/1.0.0": {
+        "runtime": {
+          "CSCNoteAppDomain.dll": {
+            "assemblyVersion": "1.0.0",
+            "fileVersion": "1.0.0.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "CSCNotesApplication/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "CSCNoteAppDomain/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
